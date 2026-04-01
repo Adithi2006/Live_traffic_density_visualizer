@@ -17,6 +17,18 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_API_URL: http://localhost:5000/api
+      NEXT_PUBLIC_TOMTOM_API_KEY: l4MrAKBstPZLSFcXbHmTb3FCcTrcgatv
+      NEXT_PUBLIC_GOOGLE_MAPS_API_KEY: AIzaSyAOVYRIgupAurZup5y1PRh8Ismb1A3lLao
+      NEXT_PUBLIC_FIREBASE_API_KEY: AIzaSyCpBbjxD2-69M5zZl_5JZOPpT2uaxQgRYI
+      NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: mission-drona.firebaseapp.com
+      NEXT_PUBLIC_FIREBASE_DATABASE_URL: https://mission-drona-default-rtdb.firebaseio.com
+      NEXT_PUBLIC_FIREBASE_PROJECT_ID: mission-drona
+      NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET: mission-drona.firebasestorage.app
+      NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: "54745068229"
+      NEXT_PUBLIC_FIREBASE_APP_ID: "1:54745068229:web:19cd11359f232938eef6ac"
+      NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID: G-XPBDTSZEXJ
     steps:
       - name: Checkout
         uses: actions/checkout@v4
